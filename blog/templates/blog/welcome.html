@@ -1,0 +1,86 @@
+{% extends "main.html" %}
+{% block main %}
+
+
+<div class="start_btn">
+    <div class="select_section">
+        <label for="category">Bo‘limni tanlang:</label>
+        <select id="category">
+            <option value="" disabled selected>Bo‘lim tanlang</option>
+            <option value="dmed">Dmed</option>
+            <option value="hamshira_toifa">Hamshira</option>
+            <option value="akusher">Akusher</option>
+            <option value="potronaj">Potronaj</option>
+            <option value="ayti">IT Attestatsiya</option>
+            <option value="uash">UASH</option>
+            <!-- Yana bo‘limlar qo‘shishingiz mumkin -->
+        </select>
+    </div>
+    <button>Testni Boshlash</button>
+</div>
+
+<!-- Info Box -->
+<div class="info_box">
+    <div class="info-title"><span>Testning qoidalari</span></div>
+    <div class="info-list">
+        <div class="info">1. Har bir savol uchun faqat <span>100 soniya</span> vaqtingiz bo'ladi.</div>
+        <div class="info">2. Javobni tanlaganingizdan so‘ng, uni qaytarib bo‘lmaydi.</div>
+        <div class="info">3. Vaqt tugashi bilan hech qanday variantni tanlay olmaysiz.</div>
+    </div>
+    <div class="buttons">
+        <button class="quit">Chiqish</button>
+        <button class="restart">Boshlash</button>
+    </div>
+</div>
+
+<!-- Quiz Box -->
+<div class="quiz_box">
+    <header>
+        <div class="title">Kompyuter savodxonlik testi</div>
+        <div class="timer">
+            <div class="time_left_txt">Time Left</div>
+            <div class="timer_sec">100</div>
+        </div>
+        <div class="time_line"></div>
+    </header>
+    <section>
+        <div class="que_text">
+            <!-- Here I've inserted question from JavaScript -->
+        </div>
+        <div class="option_list">
+            <!-- Here I've inserted options from JavaScript -->
+        </div>
+    </section>
+
+    <!-- footer of Quiz Box -->
+    <footer>
+        <div class="total_que">
+            <!-- Here I've inserted Question Count Number from JavaScript -->
+        </div>
+        <button class="next_btn">Keyingisi</button>
+    </footer>
+</div>
+
+<!-- Result Box -->
+<div class="result_box">
+    <div class="icon">
+        <i class="fas fa-crown"></i>
+    </div>
+    <div class="complete_text">SIZ TESTNI YAKUNLADINGIZ!</div>
+    <div class="score_text">
+        <!-- Here I've inserted Score Result from JavaScript -->
+    </div>
+    <div class="buttons">
+        <button style="display: none;" class="restart">Replay Quiz</button>
+        <button style="display: none;" class="quit">Quit Quiz</button>
+    </div>
+</div>
+
+<footer class="site-footer">
+  <div>Ashurov Ixtiyor</div>
+  <div>Telegram: <a href="https://t.me/DoroGa_KakaiNa" target="_blank">@DoroGa_KakaiNa</a></div>
+  <div>Telefon: <a href="tel:+998953697303">+998 95 369 73 03</a></div>
+</footer>
+
+
+{% endblock %}

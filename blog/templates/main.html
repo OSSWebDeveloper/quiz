@@ -1,0 +1,65 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from quizkamp.netlify.app/ by HTTrack Website Copier/3.x [XR&CO'2014], Fri, 08 Aug 2025 11:35:24 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head>
+    <link rel="shortcut icon" href="cropped-it_center.html" type="image/x-icon">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kampyuter Savodxonligi Testi | IT CENTER KONIMEX</title>
+    <link rel="stylesheet" href="{% static "css/style.css" %}">
+    <!-- FontAweome CDN Link for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <style>
+        .site-footer {
+  display: flex;             /* elementlarni qatorga chiqaradi */
+  flex-direction: row;       /* gorizontal yo‘nalishda */
+  justify-content: center;   /* markazlashtiradi */
+  align-items: center;       /* vertikal markazlash */
+  gap: 30px;                 /* elementlar orasidagi bo‘shliq */
+  background: linear-gradient(90deg, #0056b3, #007bff);
+  color: #f0f8ff;
+  padding: 15px 20px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  box-shadow: 0 -4px 10px rgba(0, 123, 255, 0.5);
+  z-index: 1000;
+  white-space: nowrap;       /* matn qatorini buzmaslik uchun */
+}
+.site-footer a {
+  color: #a8dadc;          /* havola rangi - yumshoq moviy */
+  text-decoration: none;   /* ostidagi chiziq yo‘q */
+  font-weight: 700;        /* qalinroq yozuv */
+  transition: color 0.3s;  /* rang o‘zgarishi uchun yumshoq animatsiya */
+}
+
+.site-footer a:hover {
+  color: #f1faee;          /* sichqoncha ustiga kelsa, ochiq rang */
+  text-decoration: underline; /* hoverda ostiga chiziq */
+}
+
+    </style>
+</head>
+<body>
+    {% block main %}
+
+    {% endblock %}
+
+        <!-- Inside this JavaScript file I've inserted Questions and Options only -->
+    <!-- <script src="{% static "js/dmed.js" %}"></script>-->
+    <!--<script src="{% static "js/hamshira_toifa.js" %}"></script>-->
+    <!--<script src="{% static "js/akusher.js" %}"></script>-->
+    <!--<script src="{% static "js/potronaj.js" %}"></script>-->
+    <!--<script src="{% static "js/ayti.js" %}"></script>-->
+    <!-- Inside this JavaScript file I've coded all Quiz Codes -->
+    <script src="{% static "js/script.js" %}" defer></script>
+
+</body>
+
+</html>

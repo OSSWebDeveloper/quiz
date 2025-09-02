@@ -1,0 +1,17 @@
+{% extends "main.html" %}
+{% block main %}
+    <form method="post" novalidate>
+        {% csrf_token %}
+        {{ form.username.label_tag }}<br>
+        {{ form.username }}
+        {% if form.username.errors %}
+            <div style="color: red;">{{ form.username.errors }}</div>
+        {% endif %}
+        <br>
+        <button type="submit">Davom etish</button>
+    </form>
+
+    <!-- start Quiz button -->
+    
+
+{% endblock %}
